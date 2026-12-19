@@ -715,12 +715,10 @@ end
 function Object3DStatic:Outline()
     self:RemoveOutline()
 
-    local GRPC = self.GetRelativePointCoordinates
-
-    local tlX, ltY, tlZ = GRPC(TOPLEFT)
-    local trX, trY, trZ = GRPC(TOPRIGHT)
-    local blX, blY, blZ = GRPC(BOTTOMLEFT)
-    local brX, brY, brZ = GRPC(BOTTOMRIGHT)
+    local tlX, ltY, tlZ = self:GetRelativePointCoordinates(TOPLEFT)
+    local trX, trY, trZ = self:GetRelativePointCoordinates(TOPRIGHT)
+    local blX, blY, blZ = self:GetRelativePointCoordinates(BOTTOMLEFT)
+    local brX, brY, brZ = self:GetRelativePointCoordinates(BOTTOMRIGHT)
 
     self.outline[1] = Line(tlX, ltY, tlZ, trX, trY, trZ)
     self.outline[2] = Line(trX, trY, trZ, brX, brY, brZ)
