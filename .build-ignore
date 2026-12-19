@@ -4,6 +4,7 @@
 .gitignore
 .vscode
 changelog.txt
-description.txt
+description.bbcode
 definitions.lua
+README.md
 test
