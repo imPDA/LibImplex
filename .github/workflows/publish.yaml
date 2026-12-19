@@ -65,5 +65,5 @@ jobs:
         addon_id: '4108'
         version: ${{ github.ref_name }}
         zip_file: /tmp/${{ steps.setup.outputs.archive_name }}
-        description_file: 'description.txt'
+        description_file: 'description.bbcode'
         changelog_file: 'changelog.txt'

@@ -1,3 +1,12 @@
+V. 26
+- Fixed `Object3DStatic.Outline`
+- View frustum dimensions are now cached once per frame for 2D marker projection
+- 2D marker anchoring optimized with `SetAnchorOffsets`
+- Reworked debug performance stats: 100-sample window with average/max work time, frame time, FPS, CPU usage and peak CPU usage
+- Added `GetPerformanceSamples` and `GetPerformanceStats` API
+- Debug window text updates are paused independently when minimized; fixed `zoneId` handling
+- Garbage collector is no longer paused during text rendering
+
 V. 25
 - `EVENT_MANAGER:UnregisterForEvent` fix
 
