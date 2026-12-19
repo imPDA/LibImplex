@@ -5,4 +5,5 @@
 .vscode
 changelog.txt
 description.txt
+definitions.lua
 test

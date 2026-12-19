@@ -271,7 +271,7 @@ function Entity:SetColor(r, g, b, a)
 end
 
 -- ----------------------------------------------------------------------------
-
+-- IMP_LibImplex_MI:Convert3DLocalPositionToWorldPosition()
 local MI_NAME = 'IMP_LibImplex_MI'
 local MI = _G[MI_NAME]
 
@@ -821,7 +821,7 @@ function Object3DStatic:GetRelativePointCoordinates(anchorPoint, offsetRight, of
     offsetUp = offsetUp or 0
     offsetForward = offsetForward or 0
 
-    local w, h = _controls[self]:Get3DLocalDimensions()  -- TOThin: store? 
+    local w, h = _controls[self]:Get3DLocalDimensions()  -- TOThin: store?
     local targetRight, targetUp = getShift(anchorPoint)
 
     local width = w * 100
